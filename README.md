@@ -41,8 +41,9 @@ Before starting the backend, ensure you have the following installed:
 
 4. **Start the Server** 
 
-    Use the following command to start the backend server:
+    The backend is written in TypeScript. Compile it, then start the server:
     ```bash
+    npm run build
     npm start
     ```
 

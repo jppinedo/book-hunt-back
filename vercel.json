@@ -1,1 +1,1 @@
-{"builds":[{"src":"server.js","use":"@vercel/node"}],"routes":[{"dest":"server.js","src":"/health"},{"dest":"server.js","src":"/api/(.*)"}],"version":2}
+{"builds":[{"src":"server.ts","use":"@vercel/node"}],"routes":[{"dest":"server.ts","src":"/health"},{"dest":"server.ts","src":"/api/(.*)"}],"version":2}
